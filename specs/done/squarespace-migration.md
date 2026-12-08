@@ -1,5 +1,7 @@
 # Migrate hudcostreets.org from Squarespace to React
 
+Status (2026-12-08): superseded. The migration moved to its own repo, `~/c/hccs/www` (`hudcostreets/www-dev`, `hudcostreets/www`), built from Jack McKee's redesign; it is live at new.hccs.dev until cutover. This repo's `org/` port, its `org-preview` workflow and the importer were removed.
+
 Requested October 20, 2026. Start in an isolated branch/worktree in this repo and work toward a preview subdomain. The existing Squarespace site and the hccs.dev link tree continue serving their current content.
 
 ## First reviewable slice

@@ -1,5 +1,7 @@
 # Shared prompt-to-preview editing for nonprofit sites
 
+Status (2026-12-08): superseded by make-it-so (`~/c/rac/make-it-so`), which implements this direction; HCCS's site (`~/c/hccs/www`) is its second org after EPC.
+
 Research and proposed direction, October 20, 2026. This is a design proposal, not authorization to deploy a new editing service or change the other projects. HCCS and EPC are the first concrete consumers. BikeJC's live site is on Wix; its old repo could be rebooted for a later adoption. Streetspace NJ and 380NWK have less immediate need for nontechnical agent publishing and should not drive the first implementation.
 
 ## Recommendation
